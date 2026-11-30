@@ -444,39 +444,39 @@
     "date": "2026-11-23",
     "area": "FR",
     "product": "Peak",
-    "delivery": "203001",
-    "price": 73.85
+    "delivery": "203101",
+    "price": 74.34
   },
   {
     "market": "power",
     "date": "2026-11-24",
     "area": "FR",
     "product": "Peak",
-    "delivery": "203001",
-    "price": 73.64
+    "delivery": "203101",
+    "price": 74.4
   },
   {
     "market": "power",
     "date": "2026-11-25",
     "area": "FR",
     "product": "Peak",
-    "delivery": "203001",
-    "price": 73.5
+    "delivery": "203101",
+    "price": 73.7
   },
   {
     "market": "power",
     "date": "2026-11-26",
     "area": "FR",
     "product": "Peak",
-    "delivery": "203001",
-    "price": 73.58
+    "delivery": "203101",
+    "price": 73.32
   },
   {
     "market": "power",
     "date": "2026-11-27",
     "area": "FR",
     "product": "Peak",
-    "delivery": "203001",
-    "price": 74.65
+    "delivery": "203101",
+    "price": 73.92
   }
 ]
