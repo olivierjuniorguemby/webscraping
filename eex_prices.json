@@ -180,15 +180,15 @@
     "date": "2026-12-14",
     "area": "FR",
     "product": "Peak",
-    "delivery": "203001",
-    "price": 81.14
+    "delivery": "203101",
+    "price": 81.81
   },
   {
     "market": "power",
     "date": "2026-12-15",
     "area": "FR",
     "product": "Peak",
-    "delivery": "203001",
-    "price": 81.05
+    "delivery": "203101",
+    "price": 81.88
   }
 ]
