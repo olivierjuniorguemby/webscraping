@@ -9,11 +9,27 @@
   },
   {
     "market": "gas",
+    "date": "2026-12-22",
+    "area": "PEG",
+    "product": null,
+    "delivery": "202701",
+    "price": 58.996
+  },
+  {
+    "market": "gas",
     "date": "2026-12-21",
     "area": "PEG",
     "product": null,
     "delivery": "202801",
     "price": 39.934
+  },
+  {
+    "market": "gas",
+    "date": "2026-12-22",
+    "area": "PEG",
+    "product": null,
+    "delivery": "202801",
+    "price": 39.874
   },
   {
     "market": "gas",
@@ -25,11 +41,27 @@
   },
   {
     "market": "gas",
+    "date": "2026-12-22",
+    "area": "PEG",
+    "product": null,
+    "delivery": "202901",
+    "price": 29.708
+  },
+  {
+    "market": "gas",
     "date": "2026-12-21",
     "area": "PEG",
     "product": null,
     "delivery": "203001",
     "price": 25.049
+  },
+  {
+    "market": "gas",
+    "date": "2026-12-22",
+    "area": "PEG",
+    "product": null,
+    "delivery": "203001",
+    "price": 25.175
   },
   {
     "market": "power",
@@ -41,11 +73,27 @@
   },
   {
     "market": "power",
+    "date": "2026-12-22",
+    "area": "FR",
+    "product": "Base",
+    "delivery": "202701",
+    "price": 112.73
+  },
+  {
+    "market": "power",
     "date": "2026-12-21",
     "area": "FR",
     "product": "Peak",
     "delivery": "202701",
     "price": 116.45
+  },
+  {
+    "market": "power",
+    "date": "2026-12-22",
+    "area": "FR",
+    "product": "Peak",
+    "delivery": "202701",
+    "price": 118.75
   },
   {
     "market": "power",
@@ -57,11 +105,27 @@
   },
   {
     "market": "power",
+    "date": "2026-12-22",
+    "area": "FR",
+    "product": "Base",
+    "delivery": "202801",
+    "price": 74.02
+  },
+  {
+    "market": "power",
     "date": "2026-12-21",
     "area": "FR",
     "product": "Peak",
     "delivery": "202801",
     "price": 83.13
+  },
+  {
+    "market": "power",
+    "date": "2026-12-22",
+    "area": "FR",
+    "product": "Peak",
+    "delivery": "202801",
+    "price": 83.74
   },
   {
     "market": "power",
@@ -73,11 +137,27 @@
   },
   {
     "market": "power",
+    "date": "2026-12-22",
+    "area": "FR",
+    "product": "Base",
+    "delivery": "202901",
+    "price": 65.19
+  },
+  {
+    "market": "power",
     "date": "2026-12-21",
     "area": "FR",
     "product": "Peak",
     "delivery": "202901",
     "price": 79.55
+  },
+  {
+    "market": "power",
+    "date": "2026-12-22",
+    "area": "FR",
+    "product": "Peak",
+    "delivery": "202901",
+    "price": 79.97
   },
   {
     "market": "power",
@@ -89,10 +169,26 @@
   },
   {
     "market": "power",
+    "date": "2026-12-22",
+    "area": "FR",
+    "product": "Base",
+    "delivery": "203001",
+    "price": 65.65
+  },
+  {
+    "market": "power",
     "date": "2026-12-21",
     "area": "FR",
     "product": "Peak",
     "delivery": "203001",
     "price": 81.44
+  },
+  {
+    "market": "power",
+    "date": "2026-12-22",
+    "area": "FR",
+    "product": "Peak",
+    "delivery": "203001",
+    "price": 81.5
   }
 ]
