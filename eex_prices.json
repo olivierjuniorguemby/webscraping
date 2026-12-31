@@ -1,191 +1,279 @@
 [
   {
-    "market": "gas",
     "date": "2026-12-28",
+    "market": "gas",
     "area": "PEG",
     "product": null,
     "delivery": "202701",
     "price": 56.979
   },
   {
-    "market": "gas",
     "date": "2026-12-29",
+    "market": "gas",
     "area": "PEG",
     "product": null,
     "delivery": "202701",
     "price": 55.757
   },
   {
-    "market": "gas",
     "date": "2026-12-28",
+    "market": "gas",
     "area": "PEG",
     "product": null,
     "delivery": "202801",
     "price": 38.869
   },
   {
-    "market": "gas",
     "date": "2026-12-29",
+    "market": "gas",
     "area": "PEG",
     "product": null,
     "delivery": "202801",
     "price": 38.703
   },
   {
+    "date": "2026-12-30",
     "market": "gas",
+    "area": "PEG",
+    "product": null,
+    "delivery": "202801",
+    "price": 38.806
+  },
+  {
     "date": "2026-12-28",
+    "market": "gas",
     "area": "PEG",
     "product": null,
     "delivery": "202901",
     "price": 29.293
   },
   {
-    "market": "gas",
     "date": "2026-12-29",
+    "market": "gas",
     "area": "PEG",
     "product": null,
     "delivery": "202901",
     "price": 29.474
   },
   {
+    "date": "2026-12-30",
     "market": "gas",
+    "area": "PEG",
+    "product": null,
+    "delivery": "202901",
+    "price": 29.502
+  },
+  {
     "date": "2026-12-28",
+    "market": "gas",
     "area": "PEG",
     "product": null,
     "delivery": "203001",
     "price": 24.887
   },
   {
-    "market": "gas",
     "date": "2026-12-29",
+    "market": "gas",
     "area": "PEG",
     "product": null,
     "delivery": "203001",
     "price": 25.224
   },
   {
-    "market": "power",
+    "date": "2026-12-30",
+    "market": "gas",
+    "area": "PEG",
+    "product": null,
+    "delivery": "203001",
+    "price": 25.178
+  },
+  {
     "date": "2026-12-28",
+    "market": "power",
     "area": "FR",
     "product": "Base",
     "delivery": "202701",
     "price": 110.2
   },
   {
-    "market": "power",
     "date": "2026-12-29",
+    "market": "power",
     "area": "FR",
     "product": "Base",
     "delivery": "202701",
     "price": 107.34
   },
   {
-    "market": "power",
     "date": "2026-12-28",
+    "market": "power",
     "area": "FR",
     "product": "Peak",
     "delivery": "202701",
     "price": 116.33
   },
   {
-    "market": "power",
     "date": "2026-12-29",
+    "market": "power",
     "area": "FR",
     "product": "Peak",
     "delivery": "202701",
     "price": 113.94
   },
   {
-    "market": "power",
     "date": "2026-12-28",
+    "market": "power",
     "area": "FR",
     "product": "Base",
     "delivery": "202801",
     "price": 71.6
   },
   {
-    "market": "power",
     "date": "2026-12-29",
+    "market": "power",
     "area": "FR",
     "product": "Base",
     "delivery": "202801",
     "price": 71.53
   },
   {
+    "date": "2026-12-30",
     "market": "power",
+    "area": "FR",
+    "product": "Base",
+    "delivery": "202801",
+    "price": 72.01
+  },
+  {
     "date": "2026-12-28",
+    "market": "power",
+    "area": "FR",
+    "product": "Peak",
+    "delivery": "202801",
+    "price": 81.6
+  },
+  {
+    "date": "2026-12-29",
+    "market": "power",
+    "area": "FR",
+    "product": "Peak",
+    "delivery": "202801",
+    "price": 82.5
+  },
+  {
+    "date": "2026-12-30",
+    "market": "power",
+    "area": "FR",
+    "product": "Peak",
+    "delivery": "202801",
+    "price": 82.05
+  },
+  {
+    "date": "2026-12-28",
+    "market": "power",
     "area": "FR",
     "product": "Base",
     "delivery": "202901",
     "price": 65.43
   },
   {
-    "market": "power",
     "date": "2026-12-29",
+    "market": "power",
     "area": "FR",
     "product": "Base",
     "delivery": "202901",
     "price": 65.17
   },
   {
+    "date": "2026-12-30",
     "market": "power",
+    "area": "FR",
+    "product": "Base",
+    "delivery": "202901",
+    "price": 65.15
+  },
+  {
     "date": "2026-12-28",
+    "market": "power",
     "area": "FR",
     "product": "Peak",
     "delivery": "202901",
     "price": 80.83
   },
   {
-    "market": "power",
     "date": "2026-12-29",
+    "market": "power",
     "area": "FR",
     "product": "Peak",
     "delivery": "202901",
     "price": 80.53
   },
   {
+    "date": "2026-12-30",
     "market": "power",
+    "area": "FR",
+    "product": "Peak",
+    "delivery": "202901",
+    "price": 80.23
+  },
+  {
     "date": "2026-12-28",
+    "market": "power",
     "area": "FR",
     "product": "Base",
     "delivery": "203001",
     "price": 66.2
   },
   {
-    "market": "power",
     "date": "2026-12-29",
+    "market": "power",
     "area": "FR",
     "product": "Base",
     "delivery": "203001",
     "price": 65.93
   },
   {
+    "date": "2026-12-30",
     "market": "power",
+    "area": "FR",
+    "product": "Base",
+    "delivery": "203001",
+    "price": 65.87
+  },
+  {
     "date": "2026-12-28",
+    "market": "power",
     "area": "FR",
     "product": "Peak",
     "delivery": "203001",
     "price": 80.89
   },
   {
-    "market": "power",
     "date": "2026-12-29",
+    "market": "power",
     "area": "FR",
     "product": "Peak",
     "delivery": "203001",
     "price": 80.82
   },
   {
+    "date": "2026-12-30",
     "market": "power",
+    "area": "FR",
+    "product": "Peak",
+    "delivery": "203001",
+    "price": 80.75
+  },
+  {
     "date": "2026-12-28",
+    "market": "power",
     "area": "FR",
     "product": "Peak",
     "delivery": "203101",
     "price": 80.67
   },
   {
-    "market": "power",
     "date": "2026-12-29",
+    "market": "power",
     "area": "FR",
     "product": "Peak",
     "delivery": "203101",
