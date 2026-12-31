@@ -40,6 +40,14 @@
     "price": 38.806
   },
   {
+    "date": "2026-12-31",
+    "market": "gas",
+    "area": "PEG",
+    "product": null,
+    "delivery": "202801",
+    "price": 39.892
+  },
+  {
     "date": "2026-12-28",
     "market": "gas",
     "area": "PEG",
@@ -64,6 +72,14 @@
     "price": 29.502
   },
   {
+    "date": "2026-12-31",
+    "market": "gas",
+    "area": "PEG",
+    "product": null,
+    "delivery": "202901",
+    "price": 30.109
+  },
+  {
     "date": "2026-12-28",
     "market": "gas",
     "area": "PEG",
@@ -86,6 +102,14 @@
     "product": null,
     "delivery": "203001",
     "price": 25.178
+  },
+  {
+    "date": "2026-12-31",
+    "market": "gas",
+    "area": "PEG",
+    "product": null,
+    "delivery": "203001",
+    "price": 25.345
   },
   {
     "date": "2026-12-28",
